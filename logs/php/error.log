@@ -1,0 +1,45 @@
+[15-Jun-2025 23:48:34 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\core\base\document.php on line 1715
+[16-Jun-2025 00:00:00 UTC] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\Requests\src\Transport\Curl.php on line 205
+[16-Jun-2025 01:27:00 UTC] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\Requests\src\Transport\Curl.php on line 205
+[16-Jun-2025 01:27:30 UTC] PHP Warning:  Attempt to read property "title" on null in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-customize-widgets.php on line 926
+[16-Jun-2025 01:35:15 UTC] PHP Warning:  Undefined array key "title" in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 502
+[16-Jun-2025 01:35:15 UTC] PHP Warning:  Undefined array key "type" in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 503
+[16-Jun-2025 01:35:28 UTC] PHP Warning:  Undefined array key "title" in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 502
+[16-Jun-2025 01:35:28 UTC] PHP Warning:  Undefined array key "type" in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 503
+[16-Jun-2025 01:38:13 UTC] PHP Fatal error:  Uncaught Error: Cannot use object of type WP_Error as array in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\local.php:1481
+Stack trace:
+#0 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\local.php(958): Elementor\TemplateLibrary\Source_Local->import_single_template('C:\\Users\\gamal\\...')
+#1 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\manager.php(675): Elementor\TemplateLibrary\Source_Local->import_template('jkit-header.jso...', 'C:\\Users\\gamal\\...')
+#2 [internal function]: Elementor\TemplateLibrary\Manager->import_template(Array)
+#3 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\manager.php(879): call_user_func(Array, Array)
+#4 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\manager.php(995): Elementor\TemplateLibrary\Manager->handle_ajax_request('import_template', Array)
+#5 [internal function]: Elementor\TemplateLibrary\Manager->Elementor\TemplateLibrary\{closure}(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#6 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Object(Closure), Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#8 C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#9 C:\Users\gamal\Local Sites\ant\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#10 C:\Users\gamal\Local Sites\ant\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#11 {main}
+  thrown in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\local.php on line 1481
+[16-Jun-2025 01:38:19 UTC] PHP Fatal error:  Uncaught Error: Cannot use object of type WP_Error as array in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\local.php:1481
+Stack trace:
+#0 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\local.php(958): Elementor\TemplateLibrary\Source_Local->import_single_template('C:\\Users\\gamal\\...')
+#1 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\manager.php(675): Elementor\TemplateLibrary\Source_Local->import_template('jkit-header.jso...', 'C:\\Users\\gamal\\...')
+#2 [internal function]: Elementor\TemplateLibrary\Manager->import_template(Array)
+#3 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\manager.php(879): call_user_func(Array, Array)
+#4 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\manager.php(995): Elementor\TemplateLibrary\Manager->handle_ajax_request('import_template', Array)
+#5 [internal function]: Elementor\TemplateLibrary\Manager->Elementor\TemplateLibrary\{closure}(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#6 C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Object(Closure), Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#8 C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#9 C:\Users\gamal\Local Sites\ant\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#10 C:\Users\gamal\Local Sites\ant\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#11 {main}
+  thrown in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\local.php on line 1481
+[16-Jun-2025 01:38:35 UTC] PHP Warning:  Undefined array key "title" in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 502
+[16-Jun-2025 01:38:35 UTC] PHP Warning:  Undefined array key "type" in C:\Users\gamal\Local Sites\ant\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 503
+[16-Jun-2025 01:38:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\Users\gamal\Local Sites\ant\app\public\wp-includes\script-loader.php:2414) in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\pluggable.php on line 1450
+[16-Jun-2025 01:38:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\Users\gamal\Local Sites\ant\app\public\wp-includes\script-loader.php:2414) in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\pluggable.php on line 1453
+[16-Jun-2025 10:54:31 UTC] PHP Warning:  Attempt to read property "title" on null in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-customize-widgets.php on line 926
+[16-Jun-2025 10:55:15 UTC] PHP Warning:  Attempt to read property "title" on null in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-customize-widgets.php on line 926
+[16-Jun-2025 23:18:11 UTC] PHP Warning:  Attempt to read property "title" on null in C:\Users\gamal\Local Sites\ant\app\public\wp-includes\class-wp-customize-widgets.php on line 926
